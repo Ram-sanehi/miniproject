@@ -1,29 +1,50 @@
 {
   "expo": {
-    "name": "DermalynxAI",
-    "slug": "DermalynxAI",
+    "name": "Dermalynx AI",
+    "slug": "dermalynx-ai",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
-    "userInterfaceStyle": "light",
-    "newArchEnabled": true,
+    "userInterfaceStyle": "dark",
     "splash": {
       "image": "./assets/splash-icon.png",
       "resizeMode": "contain",
-      "backgroundColor": "#ffffff"
+      "backgroundColor": "#000000"
     },
     "ios": {
-      "supportsTablet": true
+      "supportsTablet": true,
+      "bundleIdentifier": "com.dermalynx.ai",
+      "infoPlist": {
+        "NSCameraUsageDescription": "Dermalynx AI needs camera access to scan your skin for analysis.",
+        "NSPhotoLibraryUsageDescription": "Dermalynx AI needs photo library access to select images for analysis.",
+        "NSLocationWhenInUseUsageDescription": "Dermalynx AI needs your location to find nearby dermatology clinics.",
+        "NSMicrophoneUsageDescription": "Dermalynx AI needs microphone access for voice assistant features.",
+        "NSSpeechRecognitionUsageDescription": "Dermalynx AI needs speech recognition for voice input."
+      }
     },
     "android": {
       "adaptiveIcon": {
         "foregroundImage": "./assets/adaptive-icon.png",
-        "backgroundColor": "#ffffff"
+        "backgroundColor": "#00BFA5"
       },
-      "edgeToEdgeEnabled": true
+      "package": "com.dermalynx.ai",
+      "permissions": [
+        "CAMERA",
+        "READ_EXTERNAL_STORAGE",
+        "WRITE_EXTERNAL_STORAGE",
+        "ACCESS_FINE_LOCATION",
+        "ACCESS_COARSE_LOCATION",
+        "RECORD_AUDIO"
+      ]
     },
     "web": {
       "favicon": "./assets/favicon.png"
-    }
+    },
+    "extra": {
+      "claudeApiKey": "YOUR_CLAUDE_API_KEY"
+    },
+    "plugins": [
+      "expo-font"
+    ]
   }
 }

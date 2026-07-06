@@ -1,0 +1,14 @@
+# Asset Files Placeholder
+
+This directory should contain the following asset files:
+
+1. icon.png - App icon (1024x1024 recommended)
+2. splash.png - Splash screen image
+3. adaptive-icon.png - Android adaptive icon foreground (432x432 recommended)
+4. favicon.png - Web favicon
+
+For now, the app will use default Expo assets.
+To add custom assets:
+1. Create your icon images
+2. Place them in this directory
+3. Update app.json if needed
